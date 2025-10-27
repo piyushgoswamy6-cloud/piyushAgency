@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Piyush Agency - Talent & Streamer Management</title>
+<meta name="description" content="Piyush Agency — Professional talent & streamer management. Contact Piyush for partnerships, recruitment and talent representation." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23007ACC'/%3E%3Ctext x='50' y='55' font-size='36' text-anchor='middle' fill='white' font-family='Arial, Helvetica, sans-serif'%3EP%3C/text%3E%3C/svg%3E" />
+
+<style>
+  :root{--bg:#0f1724;--card:#0b1220;--accent:#07a;--muted:#94a3b8;--glass:rgba(255,255,255,0.04);}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#071428 0%,#071a2a 60%);color:#e6eef8;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1100px;margin:48px auto;padding:24px}
+  header{display:flex;align-items:center;gap:16px}
+  .logo{width:62px;height:62px;border-radius:10px;background:linear-gradient(135deg,#06a7ff,#6b4cff);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:28px;box-shadow:0 6px 18px rgba(7,122,204,0.18)}
+  h1{margin:0;font-size:28px}
+  p.lead{color:var(--muted);margin-top:6px}
+  .grid{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:28px}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+  .hero-actions{display:flex;gap:12px;margin-top:18px}
+  .btn{appearance:none;border:0;padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer}
+  .btn-primary{background:linear-gradient(90deg,#06a7ff,#6b4cff);color:white}
+  .btn-ghost{background:transparent;color:var(--muted);border:1px solid rgba(255,255,255,0.04)}
+  .services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+  .service{padding:14px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.02)}
+  .contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit;margin-top:8px}
+  .small{font-size:13px;color:var(--muted)}
+  footer{margin-top:28px;padding:18px;border-radius:10px;background:rgba(255,255,255,0.02);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  .social a{color:var(--muted);text-decoration:none;margin-left:10px}
+  @media(max-width:880px){.grid{grid-template-columns:1fr;}.logo{width:52px;height:52px;font-size:24px}.wrap{margin:18px;padding:16px}}
+</style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <header>
+      <div class="logo" aria-hidden="true">P</div>
+      <div>
+        <h1>Piyush Agency</h1>
+        <div class="small">Owner: Piyush — Talent, streamers & creators management</div>
+      </div>
+    </header>
+
+    <section class="grid" aria-labelledby="about-heading">
+      <div>
+        <article class="card" id="about-heading">
+          <h2 style="margin:0 0 8px 0">We connect talent with opportunity</h2>
+          <p class="lead">Piyush Agency helps streamers, creators and performance talent find partnerships with live-streaming, video-calling and content platforms. We handle recruitment, brand deals, and career development — all managed personally by <strong>Piyush</strong>.</p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="scrollToContact()">Contact Piyush</button>
+            <a class="btn btn-ghost" href="#services" role="button">Our services</a>
+          </div>
+
+          <h3 style="margin-top:18px">What we do</h3>
+          <div class="services" id="services">
+            <div class="service">
+              <strong>Talent Recruitment</strong>
+              <div class="small">Find and onboard streamers with growth potential.</div>
+            </div>
+            <div class="service">
+              <strong>Brand Partnerships</strong>
+              <div class="small">Negotiate sponsorships and campaign deals.</div>
+            </div>
+            <div class="service">
+              <strong>Stream Management</strong>
+              <div class="small">Optimize schedules, monetization and strategy.</div>
+            </div>
+            <div class="service">
+              <strong>Creator Growth</strong>
+              <div class="small">Audience building, content planning and mentoring.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" style="margin-top:14px">
+          <h3 style="margin:0 0 8px 0">About Piyush</h3>
+          <p class="small">Piyush leads the agency and is the registered owner. For all partnership and talent inquiries, contact him directly.</p>
+          <ul class="small" style="margin-top:10px;line-height:1.6">
+            <li><strong>Registered Owner:</strong> Piyush</li>
+            <li><strong>Agency Name:</strong> Piyush Agency</li>
+            <li><strong>Email:</strong> <a href="mailto:hello@piyushagency.com" style="color:inherit">hello@piyushagency.com</a></li>
+          </ul>
+        </article>
+      </div>
+
+      <aside class="card" aria-labelledby="contact-heading">
+        <h3 id="contact-heading">Get in touch</h3>
+        <p class="small">All accounts, listings and registrations are under the name <strong>Piyush</strong>. Use this form to send a message — it's emailed to the agency contact (this demo form is client-side only).</p>
+
+        <form class="contact-form" onsubmit="submitForm(event)" aria-label="Contact form for Piyush Agency">
+          <label class="small">Your name
+            <input type="text" id="name" required placeholder="Your full name" />
+          </label>
+          <label class="small">Email
+            <input type="email" id="email" required placeholder="you@example.com" />
+          </label>
+          <label class="small">Message
+            <textarea id="message" rows="5" required placeholder="Tell us about your inquiry"></textarea>
+          </label>
+
+          <div style="margin-top:12px;display:flex;gap:10px">
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <button type="button" class="btn btn-ghost" onclick="copyEmail()">Copy contact email</button>
+          </div>
+
+          <div id="form-result" class="small" style="margin-top:12px"></div>
+        </form>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:18px 0" />
+
+        <div>
+          <strong>Office</strong>
+          <div class="small" style="margin-top:6px">Registered to: <strong>Piyush</strong></div>
+          <div class="small" style="margin-top:8px">Email: <a href="mailto:hello@piyushagency.com" style="color:inherit">hello@piyushagency.com</a></div>
+          <div class="small" style="margin-top:4px">Website: <a href="#" style="color:inherit">piyushagency.com</a></div>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      <div class="small">© <span id="year"></span> Piyush Agency — All registrations & listings are under Piyush</div>
+      <div class="social small">Follow:
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Twitter/X">X</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </footer>
+  </main>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  function scrollToContact(){document.getElementById('contact-heading').scrollIntoView({behavior:'smooth'});}
+  function submitForm(e){
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const email=document.getElementById('email').value.trim();
+    const message=document.getElementById('message').value.trim();
+    const result=document.getElementById('form-result');
+    if(!name||!email||!message){result.textContent='Please complete all fields.';return;}
+    result.textContent='Thanks — your message preview is shown below. To actually send, click the "Send via Email" link.';
+    const mailto = 'mailto:hello@piyushagency.com'
+                 + '?subject=' + encodeURIComponent('Website contact from ' + name)
+                 + '&body=' + encodeURIComponent('Name: ' + name + '\\nEmail: ' + email + '\\n\\nMessage:\\n' + message);
+    const anchor = document.createElement('a');
+    anchor.href = mailto;
+    anchor.textContent = 'Send via Email';
+    anchor.style.display='inline-block';
+    anchor.style.marginTop='10px';
+    anchor.className='small';
+    result.appendChild(document.createElement('br'));
+    result.appendChild(anchor);
+  }
+  function copyEmail(){
+    navigator.clipboard && navigator.clipboard.writeText('hello@piyushagency.com').then(function(){
+      alert('Email copied to clipboard: hello@piyushagency.com');
+    }, function(){ alert('Copy failed — please copy manually: hello@piyushagency.com');});
+  }
+</script>
+</body>
+</html>
